@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "notes": "Adds a check that shows what Samsung Health is sharing.",
-  "file": "tracker-0.3.apk",
-  "sha256": "f46b39b9ee23e32861a5d01f8586bc6663678bfecedd3bcdbec5cd30c07a4b0e"
+  "versionCode": 4,
+  "versionName": "0.4",
+  "notes": "Syncs by itself every minute while the app is open.",
+  "file": "tracker-0.4.apk",
+  "sha256": "a0f93088418ca122b9fcd75be1975057a9543a63fb816edb8fe7454e7295136f"
 }

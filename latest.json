@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "notes": "Shows your version at the bottom of every screen.",
-  "file": "tracker-0.5.apk",
-  "sha256": "9ef8e02e6de5f777cb5e7c392613dd923b52e5d633433e73b8e3fe32df7744ea"
+  "versionCode": 6,
+  "versionName": "0.6",
+  "notes": "New glass look. Steps, sleep and runs measured by this phone.",
+  "file": "tracker-0.6.apk",
+  "sha256": "a763a86cc74ca04200398bedd6442ac6d84249e6c5d917eedda63a4ea4f39b98"
 }

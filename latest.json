@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.8.1",
-  "notes": "A face on the widget shows how your day is going, each widget number opens its own page, and there is a new logo.",
-  "file": "tracker-0.8.1.apk",
-  "sha256": "553a396b6704026a457e67501bf0f9d1989cec31b0c1794df98fa76f78e0c801"
+  "versionCode": 10,
+  "versionName": "0.9",
+  "notes": "Daily goals worked out from your target weight, automatic gym check-ins, and a widget that fills its space.",
+  "file": "tracker-0.9.apk",
+  "sha256": "7af24a4afae8f99e24a3bc35f2e90c96092f936615e07cfd2c0152e8c1b1fe5f"
 }

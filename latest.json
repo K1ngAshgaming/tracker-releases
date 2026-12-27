@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.9",
-  "notes": "Daily goals worked out from your target weight, automatic gym check-ins, and a widget that fills its space.",
-  "file": "tracker-0.9.apk",
-  "sha256": "7af24a4afae8f99e24a3bc35f2e90c96092f936615e07cfd2c0152e8c1b1fe5f"
+  "versionCode": 11,
+  "versionName": "0.9.1",
+  "notes": "New Tracker icon.",
+  "file": "tracker-0.9.1.apk",
+  "sha256": "9e946d64626508b7679a8f3351334bc57b10afece71d64454d132868b7aec148"
 }

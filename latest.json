@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "notes": "Your runs on a map, coloured by how fast you went.",
-  "file": "tracker-0.7.apk",
-  "sha256": "4ce0c8b16dff1ae0079b2c507f6624888db61aa93115c1ef63fa9ad6f1266a54"
+  "versionCode": 8,
+  "versionName": "0.8",
+  "notes": "Home screen widget, daily goals, meal ratings, screen time, automatic backup, reminders, patterns, focus blocks, a weekly review, and a notes page.",
+  "file": "tracker-0.8.apk",
+  "sha256": "151fc39241f8b4699823e269adf78857b413f0f575c8af2d4d99b4b72684d586"
 }

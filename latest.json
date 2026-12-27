@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "notes": "Home screen widget, daily goals, meal ratings, screen time, automatic backup, reminders, patterns, focus blocks, a weekly review, and a notes page.",
-  "file": "tracker-0.8.apk",
-  "sha256": "151fc39241f8b4699823e269adf78857b413f0f575c8af2d4d99b4b72684d586"
+  "versionCode": 9,
+  "versionName": "0.8.1",
+  "notes": "A face on the widget shows how your day is going, each widget number opens its own page, and there is a new logo.",
+  "file": "tracker-0.8.1.apk",
+  "sha256": "553a396b6704026a457e67501bf0f9d1989cec31b0c1794df98fa76f78e0c801"
 }

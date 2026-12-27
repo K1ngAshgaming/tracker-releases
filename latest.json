@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9.1",
-  "notes": "New Tracker icon.",
-  "file": "tracker-0.9.1.apk",
-  "sha256": "9e946d64626508b7679a8f3351334bc57b10afece71d64454d132868b7aec148"
+  "versionCode": 12,
+  "versionName": "0.9.2",
+  "notes": "Find your gym by name, street or postcode.",
+  "file": "tracker-0.9.2.apk",
+  "sha256": "3cfb69a4c256997430a409505fec0cf8eb160dcb832d07470456093e84a7550b"
 }

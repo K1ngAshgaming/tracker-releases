@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "0.12",
-  "notes": "The chance of reaching each goal and what would raise it, a full analysis of your data, and Bible audio now counts with the screen off.",
-  "file": "tracker-0.12.apk",
-  "sha256": "2cbb9e32406a1b34e68ee32bea03b610e97af8d9339181443a4424f51d4b4c0c"
+  "versionCode": 17,
+  "versionName": "0.12.1",
+  "notes": "Every meal idea now has a link to photos of the dish.",
+  "file": "tracker-0.12.1.apk",
+  "sha256": "fa00287f9fe3ac4b977fb37c90ff3dfd9c2d4080a44a2dc05c5b7234ce0477bf"
 }

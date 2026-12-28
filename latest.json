@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.9.3",
-  "notes": "Remove logged food with one tap, with Undo.",
-  "file": "tracker-0.9.3.apk",
-  "sha256": "47300c3ad1f18cc3291dcf65ab7ca641051b54f4d0425a50f06b463d40a92d9e"
+  "versionCode": 14,
+  "versionName": "0.10",
+  "notes": "Holiday break, Bible time, and mood, energy and focus check-ins you answer in the notification.",
+  "file": "tracker-0.10.apk",
+  "sha256": "fa745a6d894d8ac7367457f5b98d5459f35d35dab04f0af539f5bc4d503f17ae"
 }

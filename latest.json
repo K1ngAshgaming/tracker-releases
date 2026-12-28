@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.11",
-  "notes": "34 new meal ideas, like burrito bowls, katsu curry, jerk chicken and pad Thai, each with ingredients and how to make it.",
-  "file": "tracker-0.11.apk",
-  "sha256": "756370d7675e4a7879034ef4015c627c5d623b08b96c0fe4201299156d21f2d5"
+  "versionCode": 16,
+  "versionName": "0.12",
+  "notes": "The chance of reaching each goal and what would raise it, a full analysis of your data, and Bible audio now counts with the screen off.",
+  "file": "tracker-0.12.apk",
+  "sha256": "2cbb9e32406a1b34e68ee32bea03b610e97af8d9339181443a4424f51d4b4c0c"
 }

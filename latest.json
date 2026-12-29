@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.15",
-  "notes": "The run map now faces the way you should go. Loops are found in far more places and use footpaths.",
-  "file": "tracker-0.15.apk",
-  "sha256": "4a46bb56a5bccb0a4f993c2e0d8f3b8e09be4a8e2c9579dd0644fa12eccd5a7c"
+  "versionCode": 21,
+  "versionName": "0.16",
+  "notes": "Share your run as a picture over your own photo. The arrow on the run map now turns with you. Route colours: blue, green, orange, red.",
+  "file": "tracker-0.16.apk",
+  "sha256": "735d25adb3531035702cdc21b5bd7b73fe24389a9af7e4a37c9aee342d3d9646"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "0.14",
-  "notes": "A Run tab: loops that bring you back to your start, spoken directions, a beat to run to, and running stats. A Routine tab: fixed to-dos with calendars and reminders. Gym is now inside it.",
-  "file": "tracker-0.14.apk",
-  "sha256": "2aec0e301897813aede26ef81ea3263f6c832e36458a524e0c613376e95293a2"
+  "versionCode": 20,
+  "versionName": "0.15",
+  "notes": "The run map now faces the way you should go. Loops are found in far more places and use footpaths.",
+  "file": "tracker-0.15.apk",
+  "sha256": "4a46bb56a5bccb0a4f993c2e0d8f3b8e09be4a8e2c9579dd0644fa12eccd5a7c"
 }

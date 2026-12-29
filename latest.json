@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.18",
-  "notes": "The weight graph shows 1, 3 or 6 months, a year or all time. Open any graph full screen and pinch to zoom.",
-  "file": "tracker-0.18.apk",
-  "sha256": "c83c8b76b53f42b2e52ccfb08126b8c8dcccd0ec22227c64813f1aa127b12020"
+  "versionCode": 24,
+  "versionName": "0.19",
+  "notes": "Your daily calories, protein and burn goal now follow your weigh-ins. Food suggests a next meal that fits what is left today.",
+  "file": "tracker-0.19.apk",
+  "sha256": "d287867c25f2248f448190d47f9a96941a9df2e8c8e3b655bb89ff0dcf77eb0f"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.17",
-  "notes": "Add past weights from a file, in Settings. The weight graph can now show a year or all time.",
-  "file": "tracker-0.17.apk",
-  "sha256": "5787408db56dbeac8839caa830d76178df1e0aa6c3353ed0b2f1d3632477aad4"
+  "versionCode": 23,
+  "versionName": "0.18",
+  "notes": "The weight graph shows 1, 3 or 6 months, a year or all time. Open any graph full screen and pinch to zoom.",
+  "file": "tracker-0.18.apk",
+  "sha256": "c83c8b76b53f42b2e52ccfb08126b8c8dcccd0ec22227c64813f1aa127b12020"
 }

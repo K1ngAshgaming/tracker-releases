@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.13",
-  "notes": "A Gym tab: how often you have been, and a calendar of the year with an orange box for every gym day.",
-  "file": "tracker-0.13.apk",
-  "sha256": "72b8b34d1caf5dfa297c752dd7ea439b5668d5065ab0139f121f26f0af0c0d60"
+  "versionCode": 19,
+  "versionName": "0.14",
+  "notes": "A Run tab: loops that bring you back to your start, spoken directions, a beat to run to, and running stats. A Routine tab: fixed to-dos with calendars and reminders. Gym is now inside it.",
+  "file": "tracker-0.14.apk",
+  "sha256": "2aec0e301897813aede26ef81ea3263f6c832e36458a524e0c613376e95293a2"
 }

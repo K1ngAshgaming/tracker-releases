@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.19",
-  "notes": "Your daily calories, protein and burn goal now follow your weigh-ins. Food suggests a next meal that fits what is left today.",
-  "file": "tracker-0.19.apk",
-  "sha256": "d287867c25f2248f448190d47f9a96941a9df2e8c8e3b655bb89ff0dcf77eb0f"
+  "versionCode": 25,
+  "versionName": "0.20",
+  "notes": "Tracker opens on Today instead of going back to the sleep page.",
+  "file": "tracker-0.20.apk",
+  "sha256": "5d483285004cedd435db8ef24b153213cc64256038de9e2d149d2460d63551ea"
 }

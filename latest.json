@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.12.1",
-  "notes": "Every meal idea now has a link to photos of the dish.",
-  "file": "tracker-0.12.1.apk",
-  "sha256": "fa00287f9fe3ac4b977fb37c90ff3dfd9c2d4080a44a2dc05c5b7234ce0477bf"
+  "versionCode": 18,
+  "versionName": "0.13",
+  "notes": "A Gym tab: how often you have been, and a calendar of the year with an orange box for every gym day.",
+  "file": "tracker-0.13.apk",
+  "sha256": "72b8b34d1caf5dfa297c752dd7ea439b5668d5065ab0139f121f26f0af0c0d60"
 }

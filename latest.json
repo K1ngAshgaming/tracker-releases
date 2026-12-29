@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "0.21",
-  "notes": "Your numbers now pop up when you stop a run. Your last run is at the top of the Run tab, and on Today.",
-  "file": "tracker-0.21.apk",
-  "sha256": "c8f0362e8146abeb84afb4e28000a0187321dba716913163e278b894acb20b0d"
+  "versionCode": 27,
+  "versionName": "0.22",
+  "notes": "Add a treadmill run: type the minutes, speed and incline and see about how many calories you burned.",
+  "file": "tracker-0.22.apk",
+  "sha256": "e7d10307b3ed4a2a03bdb0658d763fafb33734326a7dce6ea4f1d1eefc7bb7c2"
 }

@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.16",
-  "notes": "Share your run as a picture over your own photo. The arrow on the run map now turns with you. Route colours: blue, green, orange, red.",
-  "file": "tracker-0.16.apk",
-  "sha256": "735d25adb3531035702cdc21b5bd7b73fe24389a9af7e4a37c9aee342d3d9646"
+  "versionCode": 22,
+  "versionName": "0.17",
+  "notes": "Add past weights from a file, in Settings. The weight graph can now show a year or all time.",
+  "file": "tracker-0.17.apk",
+  "sha256": "5787408db56dbeac8839caa830d76178df1e0aa6c3353ed0b2f1d3632477aad4"
 }

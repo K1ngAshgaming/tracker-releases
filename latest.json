@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.23",
-  "notes": "New mindset check-ins: a few quick taps, then a Mindset page that shows the shape of your day, what lifts you and what drains you.",
-  "file": "tracker-0.23.apk",
-  "sha256": "858588eb622ac03e292d37553ceafafefe9db4e654a0cac2aeab41c61ebc190e"
+  "versionCode": 29,
+  "versionName": "0.24",
+  "notes": "Answer check-ins right in the pop-up, one tap per question. At 8 pm it asks about the gym, routine and to-dos you have not ticked off.",
+  "file": "tracker-0.24.apk",
+  "sha256": "8b6bb5b57ce2aca497ff24450fed2cdde23079ef97aae6155559f00ed5aec66f"
 }

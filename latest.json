@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.22",
-  "notes": "Add a treadmill run: type the minutes, speed and incline and see about how many calories you burned.",
-  "file": "tracker-0.22.apk",
-  "sha256": "e7d10307b3ed4a2a03bdb0658d763fafb33734326a7dce6ea4f1d1eefc7bb7c2"
+  "versionCode": 28,
+  "versionName": "0.23",
+  "notes": "New mindset check-ins: a few quick taps, then a Mindset page that shows the shape of your day, what lifts you and what drains you.",
+  "file": "tracker-0.23.apk",
+  "sha256": "858588eb622ac03e292d37553ceafafefe9db4e654a0cac2aeab41c61ebc190e"
 }
